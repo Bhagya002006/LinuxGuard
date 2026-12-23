@@ -1,0 +1,9 @@
+# Generated runtime data
+data/*.csv
+logs/*.log
+reports/*.txt
+*.tmp
+
+# Sensitive configuration
+.env
+.env.*
